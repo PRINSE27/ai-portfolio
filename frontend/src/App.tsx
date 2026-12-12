@@ -1,5 +1,6 @@
 import ScrollProgress from './components/ScrollProgress'
 import CustomCursor from './components/CustomCursor'
+import CommandPalette from './components/CommandPalette'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Marquee from './components/Marquee'
@@ -13,6 +14,7 @@ function App() {
     <>
       <ScrollProgress />
       <CustomCursor />
+      <CommandPalette />
       <Navbar />
       <Hero />
       <Marquee />

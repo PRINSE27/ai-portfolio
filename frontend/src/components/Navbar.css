@@ -46,3 +46,17 @@
   cursor: pointer;
   font-size: 16px;
 }
+.kbd-btn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 99px;
+  padding: 4px 12px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.kbd-btn:hover {
+  color: var(--fg);
+  border-color: var(--a);
+}
