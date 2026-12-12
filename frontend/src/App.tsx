@@ -1,3 +1,5 @@
+import ScrollProgress from './components/ScrollProgress'
+import CustomCursor from './components/CustomCursor'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Marquee from './components/Marquee'
@@ -9,6 +11,8 @@ import Footer from './components/Footer'
 function App() {
   return (
     <>
+      <ScrollProgress />
+      <CustomCursor />
       <Navbar />
       <Hero />
       <Marquee />

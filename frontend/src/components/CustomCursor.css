@@ -1,0 +1,25 @@
+.cursor-ring {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 38px;
+  height: 38px;
+  margin: -19px 0 0 -19px;
+  border: 1px solid var(--a);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 80;
+  opacity: 0;
+  transition: opacity 0.3s, width 0.2s, height 0.2s, margin 0.2s, background 0.2s;
+}
+
+.cursor-ring.on {
+  opacity: 1;
+}
+
+.cursor-ring.big {
+  width: 64px;
+  height: 64px;
+  margin: -32px 0 0 -32px;
+  background: #8b6cff22;
+}

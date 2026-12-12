@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import ParticleSphere from './ParticleSphere'
 import './Hero.css'
 
 const ROLES = [
@@ -39,19 +40,25 @@ function Hero() {
 
   return (
     <section className="hero" id="top">
-      <span className="tag">
-        <i className="dot"></i>Open to Software Engineer roles
-      </span>
-      <h1>
-        Prince
-        <br />
-        <span className="gradient">Kumar</span>
-      </h1>
-      <p className="typing">{text}</p>
-      <div className="cta">
-        <a className="btn primary" href="#lab">Try my AI Lab ✨</a>
-        <a className="btn" href="#work">See my work</a>
+      <ParticleSphere />
+
+      <div className="hero-text">
+        <span className="tag">
+          <i className="dot"></i>Open to Software Engineer roles
+        </span>
+        <h1>
+          Prince
+          <br />
+          <span className="gradient">Kumar</span>
+        </h1>
+        <p className="typing">{text}</p>
+        <div className="cta">
+          <a className="btn primary" href="#work">See my work</a>
+          <a className="btn" href="#contact">Contact me</a>
+        </div>
       </div>
+
+      <p className="hint">Click the particles to change the shape</p>
     </section>
   )
 }

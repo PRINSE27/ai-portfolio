@@ -8,13 +8,13 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    title: 'CareerLens',
-    kind: 'Full-stack platform',
-    description:
-      'A career platform built to analyze resumes and recommend jobs, with secure authentication and a dashboard.',
-    tech: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma'],
-    link: 'https://github.com/PRINSE27/career-lens',
-  },
+  title: 'CareerLens',
+  kind: 'Full-stack AI platform',
+  description:
+    'A career platform with secure sign-up and a dashboard. It analyzes your resume with an AI model and finds matching jobs through the Adzuna job-search API.',
+  tech: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Adzuna API'],
+  link: 'https://github.com/PRINSE27/career-lens',
+},
   {
     title: 'LeetCode Solutions',
     kind: 'Problem solving',
