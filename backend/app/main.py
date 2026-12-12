@@ -1,16 +1,25 @@
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from app import models  # noqa: F401  (importing registers the tables)
+from app.config import settings
+from app.database import Base, engine
 from app.routes import contact
 
-app = FastAPI(title="Portfolio API")
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    Base.metadata.create_all(bind=engine)
+    yield
+
+
+app = FastAPI(title="Portfolio API", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "https://ai-portfolio-rosy-six.vercel.app",
-    ],
+    allow_origins=settings.allowed_origins,
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],
 )
