@@ -1,3 +1,4 @@
+import BootScreen from './components/BootScreen'
 import ScrollProgress from './components/ScrollProgress'
 import CustomCursor from './components/CustomCursor'
 import CommandPalette from './components/CommandPalette'
@@ -12,6 +13,7 @@ import Footer from './components/Footer'
 function App() {
   return (
     <>
+      <BootScreen />
       <ScrollProgress />
       <CustomCursor />
       <CommandPalette />
